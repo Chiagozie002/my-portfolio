@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* #82e9f9 for links */
+/* #1d1d1b for anytext or btn that needs black */
+/* #122536 for background color 3 */
+/* #2477a2 for btn colour */
+/* #274760 for background color 1 */
+/* #172c3f for background colour 2 */
+
+.family-container{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.header-container{
+    background: radial-gradient( #224158, #172c3f, #122536, #1d1d1b);
+    width: 100%;
+    height: 90vh;
+}
